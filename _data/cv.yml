@@ -1,189 +1,263 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Tanul Gupta
+  label: Postdoctoral Fellow, Quantum Many-Body Physics
+  email: tanulgupta123@outlook.com
+  location: Strasbourg, France
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Postdoctoral researcher in computational quantum many-body physics working on strongly correlated bosonic systems with long-range hopping and interactions.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: galvanixer
     - network: LinkedIn
-      username: example
+      username: tanulgupta123
+    - network: X
+      username: TanulGupta
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    street: Centre Europeen de Sciences Quantiques (CESQ), Bat. 120, 23 rue du Loess
+    city: Strasbourg
+    region: Grand Est
+    postalCode: 67034
+    countryCode: FR
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
+      - institution: University of Strasbourg
+        location: Strasbourg, France
+        area: Computational Quantum Physics
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        start_date: 2021-09
+        end_date: 2024-12
         highlights:
-          - Description 1.
-          - Description 2.
+          - Marie Sklodowska-Curie Early Stage Researcher (MOQS programme, EU H2020 Grant No. 955479).
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
+      - institution: University of Cologne
+        location: Cologne, Germany
         area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+        studyType: MSc (Honors)
+        start_date: 2018-10
+        end_date: 2021-02
         highlights:
-          - Description 1.
-          - Description 2.
+          - Graduated with distinction (Grade 1.26 on the German 5-point scale).
+          - Awarded BCGS Honours Scholarship with full monthly stipend.
+
+      - institution: Indian Institute of Space Science and Technology (IIST)
+        location: Thiruvananthapuram, India
+        area: Physical Sciences
+        studyType: BTech
+        start_date: 2008
+        end_date: 2012
+        highlights:
+          - CGPA 8.85/10; ranked 2nd in graduating cohort.
+          - Admitted through IIT-JEE; awarded Department of Space assistantship.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: University of Strasbourg
+        position: Postdoctoral Researcher, Quantum Many-Body Systems and Computational Physics
+        location: Strasbourg, France
+        start_date: 2025-01
+        end_date: present
         highlights:
-          - Relativity
-          - Description 2.
+          - Studied dipolar exciton supersolids with worm-algorithm QMC and tensor-network cross-validation, supporting recent experimental observations.
+          - Co-supervised numerically exact QMC studies of Bose-Hubbard polarons from weak to strong coupling.
+          - Implemented a resonance-filtered extended Bose-Hubbard Hamiltonian and benchmarked neural quantum state ansatze against exact diagonalization.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Space Applications Centre (ISRO)
+        position: Scientist
+        location: Ahmedabad, India
+        start_date: 2012
+        end_date: 2018
         highlights:
-          - Description 1.
-          - Description 2.
+          - Designed and implemented AstroSat/CZTI Level-2 data reduction pipelines and mission analysis tooling.
+          - Developed Extended Kalman Filter methods for autonomous spacecraft navigation from X-ray pulsar timing.
+          - Built telemetry-to-archive pipelines for Mars Orbiter Mission payload operations.
+          - Led calibration and in-orbit imaging validation activities for Cartosat-2C.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    Research:
+      - company: University of Strasbourg
+        position: PhD Researcher, Quantum Many-Body Systems and Computational Physics
+        location: Strasbourg, France
+        start_date: 2021-09
+        end_date: 2024-12
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Discovered non-BKT scale-invariant transitions in 1D long-range bosonic systems with power-law hopping.
+          - Mapped ordering regimes across long-range and short-range critical behavior in large-scale QMC simulations.
+          - "Thesis: Novel Phases in Long-Range Interacting Quantum Many-Body Systems."
+          - "Advisor: Prof. Guido Pupillo."
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: University of Cologne
+        position: MSc Researcher
+        location: Cologne, Germany
+        start_date: 2018-10
+        end_date: 2021-02
+        highlights:
+          - Developed memory- and cache-efficient Julia algorithms for mixed-state quantum dynamics in a product-operator basis.
+          - Simulated dynamics up to 512 qubits (1D Heisenberg XY) and 2D lattices without truncating state representation.
+          - "Thesis: Simulating the Time Evolution of Large, Sparse Quantum States."
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+    Teaching:
+      - company: University of Strasbourg
+        position: Co-supervisor (PhD)
+        location: Strasbourg, France
+        start_date: 2025-09
+        end_date: present
+        highlights:
+          - Co-supervising strongly coupled impurity Bose-Hubbard model work and multi-worm QMC extensions.
+
+      - company: University of Strasbourg
+        position: Co-supervisor (MSc Thesis)
+        location: Strasbourg, France
+        start_date: 2024
+        end_date: 2024
+        highlights:
+          - Co-supervised numerically exact QMC studies of Bose-Hubbard polarons (published in Physical Review B 112, L220201, 2025).
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Bose-Hubbard model with power-law hopping in one dimension
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - T. Gupta
+          - N. V. Prokof'ev
+          - G. Pupillo
+        publisher: Physical Review Letters
+        releaseDate: 2026
+        summary: Established scale-invariant critical behavior induced by power-law hopping in one-dimensional Bose-Hubbard systems.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: Scale-invariant phase transition of disordered bosons in one dimension
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - T. Gupta
+          - G. Masella
+          - F. Mattiotti
+          - N. V. Prokof'ev
+          - G. Pupillo
+        publisher: Physical Review B 111, L020503
+        releaseDate: 2025
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: Bose-Hubbard polaron from weak to strong coupling
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - T. Hartweg
+          - T. Gupta
+          - G. Pupillo
+        publisher: Physical Review B 112, L220201
+        releaseDate: 2025
+
+      - title: Supersolid crystals of dipolar excitons in a lattice
+        authors:
+          - F. Dubin
+          - C. Morin
+          - C. Lagon
+          - T. Gupta
+          - N. Reinic
+          - K. Baldwin
+          - L. Pfeiffer
+          - G. Pupillo
+        publisher: Submitted to Nature
+        releaseDate: 2025
+
+      - title: "Soft X-ray focusing telescope aboard AstroSat: design, characteristics and performance"
+        authors:
+          - K. P. Singh
+          - G. C. Stewart
+          - N. J. Westergaard
+          - S. Bhattacharayya
+          - S. Chandra
+          - et al.
+        publisher: Journal of Astrophysics and Astronomy 38(2), 29
+        releaseDate: 2017
+
+    Talks:
+      - name: Invited talk, Novel phases in long-range interacting quantum many-body systems (MPIPKS)
+        date: 2025-11
+        location: Dresden, Germany
+
+      - name: Invited talk, Novel phases in long-range interacting quantum many-body systems (Morigi group)
+        date: 2025-05
+        location: Saarland University, Germany
+
+      - name: Invited talk, Correlated phases of bosons with dipolar interactions and power-law hopping
+        date: 2025-06
+        location: Russian Quantum Centre
+
+      - name: Contributed talk, Scale-invariant phase transitions of disordered bosons in one dimension (JMC 2024)
+        date: 2024-10
+        location: Marseille, France
+
+      - name: Contributed talk, Disordered bosonic systems with power-law hopping
+        date: 2023-08
+        location: Bad Honnef, Germany
+
+      - name: Invited talk, Autonomous spacecraft navigation using X-ray pulsars
+        date: 2018-04
+        location: IIT Gandhinagar, India
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Algorithms
+        level: Advanced
+        icon: fa-solid fa-code-branch
+        keywords: Worm-algorithm QMC, Exact diagonalization, Neural-network quantum states, Tensor-network benchmarking
+
+      - name: Systems
+        level: Advanced
+        icon: fa-solid fa-atom
+        keywords: Bose-Hubbard models, Long-range hopping and interactions, Polarons, Supersolidity, Quantum phase transitions
+
+      - name: Programming
+        level: Advanced
+        icon: fa-solid fa-laptop-code
+        keywords: Julia, C, C++, Python, Bash/Shell, MATLAB
+
+      - name: HPC
+        level: Advanced
+        icon: fa-solid fa-server
+        keywords: Slurm, MPI, OpenMP, Profiling, Optimization
+
+      - name: Libraries and Tools
+        level: Advanced
+        icon: fa-solid fa-toolbox
+        keywords: NetKet, Yao.jl, Makie.jl, Matplotlib, Mathematica, Git, LaTeX, Docker, CI/CD workflows
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
       - name: English
-        summary: "Fluent"
+        summary: Fluent
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Hindi
+        summary: Native proficiency
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+    Awards:
+      - title: Marie Sklodowska-Curie Early Stage Researcher
+        date: 2021
+        awarder: MOQS programme (EU H2020)
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+      - title: BCGS Honours Scholarship
+        date: 2018
+        awarder: University of Cologne/Bonn
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - title: Outstanding Scientist recognition (consecutive annual reviews)
+        date: 2012-2017
+        awarder: ISRO
 
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - title: 2nd rank in BTech Physical Sciences
+        date: 2012
+        awarder: Indian Institute of Space Science and Technology
+
+    Service:
+      - name: Referee, American Physical Society journals
+        icon: fa-solid fa-book-open
+        summary: Referee for Physical Review Letters, Physical Review B, and Physical Review A.
+
+      - name: Co-organiser, 29th Young Atom Opticians conference
+        icon: fa-solid fa-people-group
+        summary: Led website and outreach for YAO 2024 in Strasbourg and chaired an invited-speaker session.
 
     References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Prof. Guido Pupillo
+        icon: fa-solid fa-user-tie
+        reference: "Distinguished Professor, University of Strasbourg. PhD advisor. Contact: pupillo@unistra.fr"
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Prof. Tommaso Calarco
+        icon: fa-solid fa-user-tie
+        reference: "Director, Institute of Quantum Control (PGI-8), Forschungszentrum Julich. MSc advisor. Contact: t.calarco@fz-juelich.de"
+
+      - name: Prof. Dipankar Bhattacharya
+        icon: fa-solid fa-user-tie
+        reference: "Distinguished Professor and Dean, IUCAA. Professional reference (AstroSat/CZTI). Contact: dipankar@iucaa.in"
