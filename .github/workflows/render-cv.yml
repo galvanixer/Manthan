@@ -9,6 +9,9 @@ on:
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - "assets/rendercv/*_CV.yaml"
+      - "assets/rendercv/*_CV.yml"
+      - ".github/workflows/render-cv.yml"
   workflow_call:
   workflow_dispatch:
 permissions:
@@ -25,13 +28,18 @@ jobs:
       - name: Install RenderCV
         run: |
           pip install -r requirements.txt
-      - name: RenderCV
+      - name: Find RenderCV input file
+        id: find_cv
         run: |
-          cv_file=$(find _data  -maxdepth 1 -type f \( -name "cv.yaml" -o -name "cv.yml" \))
+          cv_file=$(find assets/rendercv -maxdepth 1 -type f \( -name "*_CV.yaml" -o -name "*_CV.yml" \) | head -n 1)
+          echo "cv_file=$cv_file" >> "$GITHUB_OUTPUT"
           if [ -z "$cv_file" ]; then
-            echo "No cv.yml file found!"
-            exit 1
+            echo "No dedicated RenderCV input file found in assets/rendercv. Skipping render job."
           fi
+      - name: RenderCV
+        if: ${{ steps.find_cv.outputs.cv_file != '' }}
+        run: |
+          cv_file="${{ steps.find_cv.outputs.cv_file }}"
           rendercv_dir=$(find assets -maxdepth 1 -type d -name "rendercv")
           if [ -z "$rendercv_dir" ]; then
             echo "No RenderCV config directory found!"
@@ -45,14 +53,16 @@ jobs:
           rendercv render $cv_file --settings $settings
           rm assets/rendercv/rendercv_output/*.typ
       - name: Upload rendercv_output as an artifact
+        if: ${{ steps.find_cv.outputs.cv_file != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: RenderCV Output
           path: assets/rendercv/rendercv_output
       - name: Push the changes
+        if: ${{ steps.find_cv.outputs.cv_file != '' }}
         run: |
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
           git add -A
-          git commit -m "chore: render the latest CV"
+          git commit -m "chore: render the latest CV" || echo "No changes to commit."
           git push
