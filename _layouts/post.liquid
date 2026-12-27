@@ -13,11 +13,21 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post is-article">
   <header class="post-header">
+    {% if url_beginning == '/blog/' -%}
+      <a class="back" href="{{ '/blog/' | relative_url }}">Back to the blog</a>
+    {%- endif %}
+    {% if page.categories.size > 0 %}
+      <p class="label">{{ page.categories | join: ' / ' }}</p>
+    {% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="post-description">{{ page.description }}</p>
+    {% endif %}
     <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
+      {% assign read_time = page.content | number_of_words | divided_by: 180 | plus: 1 %}
+      {{ page.date | date: '%B %-d, %Y' }} &middot; {{ read_time }} min read
       {% if page.author %}by {{ page.author }}{% endif %}
       {% assign last_date = page.last_modified_at | default: page.last_updated %}
       {% if last_date %}, last updated on {{ last_date | date: '%B %d, %Y' }}{% endif %}

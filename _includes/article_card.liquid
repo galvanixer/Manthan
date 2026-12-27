@@ -1,0 +1,23 @@
+{% comment %} One article card. Give a post `thumbnail:` for a photo, or `art:` lattice, wave or orbit for a drawing. {% endcomment %}
+{% assign read_time = include.post.content | number_of_words | divided_by: 180 | plus: 1 %}
+<article class="article-card">
+  {% if include.post.thumbnail %}
+    <img src="{{ include.post.thumbnail | relative_url }}" alt="">
+  {% else %}
+    {% include art.liquid name=include.post.art %}
+  {% endif %}
+  <div class="text">
+    {% if include.post.categories.size > 0 %}
+      <p class="label">{{ include.post.categories | first }}</p>
+    {% endif %}
+    <h3>
+      <a href="{% if include.post.redirect contains '://' %}{{ include.post.redirect }}{% else %}{{ include.post.redirect | default: include.post.url | relative_url }}{% endif %}">
+        {{- include.post.title -}}
+      </a>
+    </h3>
+    {% if include.post.description %}
+      <p>{{ include.post.description }}</p>
+    {% endif %}
+    <p class="meta">{{ include.post.date | date: '%B %-d, %Y' }} &middot; {{ read_time }} min read</p>
+  </div>
+</article>

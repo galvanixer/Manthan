@@ -15,25 +15,24 @@ layout: default
 
 <div class="post">
   <header class="post-header">
+    {% if page.eyebrow %}
+      <p class="label">{{ page.eyebrow }}</p>
+    {% endif %}
     <h1 class="post-title">
-      {{ page.title }}
-      {% if page.cv_pdf %}
-        <a
-          {% if page.cv_pdf contains '://' %}
-            href="{{ page.cv_pdf }}"
-          {% else %}
-            href="{{ page.cv_pdf | relative_url }}"
-          {% endif %}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="float-right"
-        >
-          <i class="fa-solid fa-file-pdf"></i>
-        </a>
-      {% endif %}
+      {{ page.title -}}
+      <span class="accent">.</span>
     </h1>
     {% if page.description %}
       <p class="post-description">{{ page.description }}</p>
+    {% endif %}
+    {% if page.cv_pdf %}
+      <a
+        class="button"
+        href="{% if page.cv_pdf contains '://' %}{{ page.cv_pdf }}{% else %}{{ page.cv_pdf | relative_url }}{% endif %}"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Download as PDF</a
+      >
     {% endif %}
   </header>
 
@@ -178,6 +177,12 @@ layout: default
               {% elsif section_title == 'References' %}
                 {% assign entries = section_entries %}
                 {% include cv/references.liquid %}
+              {% elsif section_entries[0].company %}
+                {% assign entries = section_entries %}
+                {% include cv/experience.liquid %}
+              {% elsif section_entries[0].name %}
+                {% assign entries = section_entries %}
+                {% include cv/items.liquid %}
               {% else %}
                 <!-- Generic section -->
                 {% for entry in section_entries %}

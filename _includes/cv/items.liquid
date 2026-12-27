@@ -1,0 +1,24 @@
+{% comment %} Simple dated or described entries, such as talks and service: name, date, location, summary {% endcomment %}
+
+<ul class="card-text list-group list-group-flush">
+  {% for entry in entries %}
+    <li class="list-group-item">
+      <div class="row">
+        <div class="col-sm-2">
+          {% if entry.date -%}
+            <span class="badge">{{ entry.date }}</span>
+          {%- endif %}
+        </div>
+        <div class="col-sm-10">
+          <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.name }}</h6>
+          {% if entry.location %}
+            <h6 class="ml-1 ml-md-4">{{ entry.location }}</h6>
+          {% endif %}
+          {% if entry.summary %}
+            <h6 class="ml-1 ml-md-4">{{ entry.summary }}</h6>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
